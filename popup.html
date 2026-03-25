@@ -19,7 +19,7 @@
         <span id="save-status"></span>
       </div>
 
-      <!-- 个人信息 -->
+      <!-- 个人信息 (fixed) -->
       <fieldset>
         <legend>个人信息</legend>
         <label>姓名: <input type="text" id="name" /></label>
@@ -47,122 +47,28 @@
         /></label>
       </fieldset>
 
-      <!-- 教育经历 1 -->
+      <!-- 教育经历 (dynamic) -->
       <fieldset>
-        <legend>教育经历 ① (最高学历)</legend>
-        <label>学校名称: <input type="text" id="edu1_school" /></label>
-        <label
-          >开始时间: <input type="text" id="edu1_start" placeholder="YYYY-MM"
-        /></label>
-        <label
-          >结束时间: <input type="text" id="edu1_end" placeholder="YYYY-MM"
-        /></label>
-        <label>学院名称: <input type="text" id="edu1_college" /></label>
-        <label>专业名称: <input type="text" id="edu1_major" /></label>
-        <label
-          >学历: <input type="text" id="edu1_degree" placeholder="硕士研究生"
-        /></label>
-        <label>研究方向: <input type="text" id="edu1_research" /></label>
-        <label
-          >学习形式:
-          <input type="text" id="edu1_study_type" placeholder="统招全日制"
-        /></label>
-        <label>成绩(GPA): <input type="text" id="edu1_gpa" /></label>
-        <label
-          >班级排名:
-          <input type="text" id="edu1_class_rank" placeholder="前10%"
-        /></label>
-        <label
-          >专业排名:
-          <input type="text" id="edu1_major_rank" placeholder="前10%"
-        /></label>
+        <legend>教育经历 <button type="button" class="btn-add" data-section="educations">+ 添加</button></legend>
+        <div id="educations-container" class="section-container"></div>
       </fieldset>
 
-      <!-- 教育经历 2 -->
+      <!-- 实习经历 (dynamic) -->
       <fieldset>
-        <legend>教育经历 ② (本科)</legend>
-        <label>学校名称: <input type="text" id="edu2_school" /></label>
-        <label
-          >开始时间: <input type="text" id="edu2_start" placeholder="YYYY-MM"
-        /></label>
-        <label
-          >结束时间: <input type="text" id="edu2_end" placeholder="YYYY-MM"
-        /></label>
-        <label>学院名称: <input type="text" id="edu2_college" /></label>
-        <label>专业名称: <input type="text" id="edu2_major" /></label>
-        <label
-          >学历: <input type="text" id="edu2_degree" placeholder="本科"
-        /></label>
-        <label>研究方向: <input type="text" id="edu2_research" /></label>
-        <label
-          >学习形式:
-          <input type="text" id="edu2_study_type" placeholder="统招全日制"
-        /></label>
-        <label>成绩(GPA): <input type="text" id="edu2_gpa" /></label>
-        <label
-          >班级排名:
-          <input type="text" id="edu2_class_rank" placeholder="前10%"
-        /></label>
-        <label
-          >专业排名:
-          <input type="text" id="edu2_major_rank" placeholder="前10%"
-        /></label>
+        <legend>实习经历 <button type="button" class="btn-add" data-section="internships">+ 添加</button></legend>
+        <div id="internships-container" class="section-container"></div>
       </fieldset>
 
-      <!-- 实习经历 -->
+      <!-- 项目经历 (dynamic) -->
       <fieldset>
-        <legend>实习经历</legend>
-        <label>单位名称: <input type="text" id="intern_company" /></label>
-        <label>所在部门: <input type="text" id="intern_dept" /></label>
-        <label
-          >开始时间: <input type="text" id="intern_start" placeholder="YYYY-MM"
-        /></label>
-        <label
-          >结束时间: <input type="text" id="intern_end" placeholder="YYYY-MM"
-        /></label>
-        <label>职位名称: <input type="text" id="intern_job" /></label>
-        <label>实习内容: <textarea id="intern_desc" rows="4"></textarea></label>
+        <legend>项目经历 <button type="button" class="btn-add" data-section="projects">+ 添加</button></legend>
+        <div id="projects-container" class="section-container"></div>
       </fieldset>
 
-      <!-- 项目经历 1 -->
+      <!-- 获奖情况 (dynamic) -->
       <fieldset>
-        <legend>项目经历 ①</legend>
-        <label>项目名称: <input type="text" id="proj1_name" /></label>
-        <label>职务(角色): <input type="text" id="proj1_role" /></label>
-        <label
-          >开始时间: <input type="text" id="proj1_start" placeholder="YYYY-MM"
-        /></label>
-        <label
-          >结束时间: <input type="text" id="proj1_end" placeholder="YYYY-MM"
-        /></label>
-        <label>项目描述: <textarea id="proj1_desc" rows="4"></textarea></label>
-      </fieldset>
-
-      <!-- 项目经历 2 -->
-      <fieldset>
-        <legend>项目经历 ②</legend>
-        <label>项目名称: <input type="text" id="proj2_name" /></label>
-        <label>职务(角色): <input type="text" id="proj2_role" /></label>
-        <label
-          >开始时间: <input type="text" id="proj2_start" placeholder="YYYY-MM"
-        /></label>
-        <label
-          >结束时间: <input type="text" id="proj2_end" placeholder="YYYY-MM"
-        /></label>
-        <label>项目描述: <textarea id="proj2_desc" rows="4"></textarea></label>
-      </fieldset>
-
-      <!-- 获奖情况 -->
-      <fieldset>
-        <legend>获奖情况</legend>
-        <label>获奖项: <input type="text" id="award_name" /></label>
-        <label
-          >获奖时间:
-          <input type="text" id="award_time" placeholder="YYYY-MM-DD"
-        /></label>
-        <label
-          >获奖级别: <input type="text" id="award_level" placeholder="院校级"
-        /></label>
+        <legend>获奖情况 <button type="button" class="btn-add" data-section="awards">+ 添加</button></legend>
+        <div id="awards-container" class="section-container"></div>
       </fieldset>
     </form>
 

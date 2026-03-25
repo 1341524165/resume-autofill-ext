@@ -40,6 +40,9 @@ legend {
   padding: 0 5px;
   border: 1px solid #ddd;
   border-radius: 4px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 
 label {
@@ -112,4 +115,77 @@ button {
 #save-status {
   font-size: 13px;
   color: green;
+}
+
+/* ===== Dynamic Entry Cards ===== */
+
+.entry-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 10px;
+  background: #fff;
+  position: relative;
+  transition: box-shadow 0.2s;
+}
+
+.entry-card:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.entry-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.entry-card-title {
+  font-weight: bold;
+  font-size: 13px;
+  color: #555;
+}
+
+.btn-delete {
+  background: #dc3545;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 4px 10px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-delete:hover {
+  background: #c82333;
+}
+
+.btn-add {
+  background: #17a2b8;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 4px 12px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-add:hover {
+  background: #138496;
+}
+
+.section-container {
+  margin-top: 5px;
+}
+
+.empty-hint {
+  color: #999;
+  font-size: 12px;
+  font-style: italic;
+  padding: 10px;
+  text-align: center;
 }
